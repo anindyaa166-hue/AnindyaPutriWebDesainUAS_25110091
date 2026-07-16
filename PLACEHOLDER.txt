@@ -1,0 +1,4 @@
+Taruh foto asli produk Gimdu di folder ini (misalnya: gimbab-klasik.jpg, hero-1.jpg, dll),
+lalu ganti placeholder emoji/warna di index.html, about.html, dan produk.html dengan tag <img src="img/nama-file.jpg" alt="...">.
+
+Gunakan foto yang benar-benar kamu ambil sendiri dari lokasi UMKM, sesuai ketentuan UAS.
